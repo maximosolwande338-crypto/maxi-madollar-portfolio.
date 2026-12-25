@@ -291,6 +291,43 @@ footer {
   transform: scale(1.05);
   box-shadow: 0 0 15px #25D366;
   }
+  /* MAXI MADOLLAR PREMIUM EFFECTS */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  animation: pageFade 1.2s ease;
+}
+
+@keyframes pageFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+h1, h2 {
+  color: gold;
+  text-shadow: 0 0 12px rgba(255, 215, 0, 0.5);
+}
+
+button, .socials a, .whatsapp-btn {
+  transition: all 0.35s ease;
+}
+
+button:hover, .socials a:hover, .whatsapp-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 18px gold;
+}
+
+.gallery-grid img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 20px gold;
+  }
 </style>
 
 <a href="https://wa.me/254796768258"
