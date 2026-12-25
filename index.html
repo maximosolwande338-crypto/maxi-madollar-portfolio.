@@ -198,7 +198,14 @@ footer {
 </head>
 
 <body>
+<div class="welcome-screen">
+  <h1>MAXI MADOLLAR</h1>
+  <p>STYLE • CLASS • LIFESTYLE</p>
 
+  <a href="#home" class="enter-btn">
+    ENTER WEBSITE
+  </a>
+</div>
 <header>
   <div class="logo">MAXI MADOLLAR.</div>
 
@@ -327,6 +334,41 @@ button:hover, .socials a:hover, .whatsapp-btn:hover {
 .gallery-grid img:hover {
   transform: scale(1.04);
   box-shadow: 0 0 20px gold;
+  }
+  /* LUXURY WELCOME SCREEN */
+
+.welcome-screen {
+  text-align: center;
+  padding: 65px 15px;
+  background: linear-gradient(135deg, #000, #17120a, #000);
+  border-bottom: 2px solid gold;
+}
+
+.welcome-screen h1 {
+  font-size: 34px;
+  letter-spacing: 4px;
+  animation: goldGlow 2s infinite alternate;
+}
+
+.welcome-screen p {
+  color: white;
+  letter-spacing: 3px;
+}
+
+.enter-btn {
+  display: inline-block;
+  padding: 13px 28px;
+  color: black;
+  background: gold;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+@keyframes goldGlow {
+  from { text-shadow: 0 0 5px gold; }
+  to { text-shadow: 0 0 25px gold; }
   }
 </style>
 
